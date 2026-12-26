@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="https://qasimmirza-dev.netlify.app/"><strong>Portfolio</strong></a> ·
-  <a href="https://github.com/qasimmirza2110/qasimmirza2110/blob/main/assets/Qasim-Hussain-Mirza-Resume.pdf"><strong>Résumé</strong></a> ·
+  <a href="https://github.com/qasimmirza2110/qasimmirza2110/blob/main/assets/Qasim-Hussain-Mirza-Resume.pdf"><strong>Resume</strong></a> ·
   <a href="https://www.linkedin.com/in/qasimmirza2110/"><strong>LinkedIn</strong></a> ·
   <a href="mailto:qasimmirza2110@gmail.com"><strong>Email</strong></a>
 </p>
